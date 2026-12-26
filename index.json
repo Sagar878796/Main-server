@@ -107,7 +107,7 @@
     {
         "title": "XIAOMI TV+",
         "imageUrl": "https:\/\/iili.io\/BxY8Yjj.png",
-        "m3uLink": "https://gikotv.amitbala1993.workers.dev/jstr4web.json",
+        "m3uLink": "https://prtstream.vercel.app/api/prt",
         "status": "working"
     }
 ]
